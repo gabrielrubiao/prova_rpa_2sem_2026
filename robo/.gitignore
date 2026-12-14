@@ -1,0 +1,9 @@
+.venv/
+venv/
+.env
+credentials.json
+token.json
+estado/
+*.log
+__pycache__/
+.pytest_cache/
